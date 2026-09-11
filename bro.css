@@ -893,6 +893,14 @@
   font-size: 0.82rem;
   font-weight: 700;
 }
+.bro-changelog-entry + .bro-changelog-entry {
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+.bro-changelog-entry > p {
+  margin-top: 14px;
+}
 .bro-form-honey {
   position: absolute;
   left: -9999px;
