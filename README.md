@@ -78,11 +78,8 @@ info@twinunifiedstudios.com
 
 ## Legal
 
-- [Privacy Policy](https://twinunifiedstudios.com/privacy.html)  
-- [Cookie Notice](https://twinunifiedstudios.com/cookiesnotice.html)  
-- [Terms of Service](https://twinunifiedstudios.com/terms.html)  
-- [DMCA Notice](https://twinunifiedstudios.com/dmca.html)  
-- [Accessibility Statement](https://twinunifiedstudios.com/accessibility.html)
+- [Privacy Policy](https://twinunifiedstudios.com/privacypolicy.html)
+- [Terms of Service](https://twinunifiedstudios.com/tos.html)
 
 ---
 
